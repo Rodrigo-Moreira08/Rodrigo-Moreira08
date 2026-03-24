@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi there 👋 sou o Rodrigo tenho 18 anos e estudo programaçao na escola segundaria de maximinos
+- Python
+- HTML, CSS, JavaScript
+- Git e GitHub
+- Bases de dados (MySQL)
 
 <!--
 **Rodrigo-Moreira08/Rodrigo-Moreira08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
